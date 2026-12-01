@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15291d">
+  <meta name="description" content="Follow Chotu posts and updates on Telegram.">
+  <title>Chotu on Telegram</title>
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '4249936865304289');
+    fbq('track', 'PageView');
+    </script>
+  <!-- End Meta Pixel Code -->
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #f4f6eb; background: #15291d; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .layout { width: min(100% - 48px, 1120px); margin-inline: auto; min-height: 100svh;
+      display: flex; flex-direction: column; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-block: 24px;
+      border-bottom: 1px solid #b1ccac45; }
+    .brand { font-size: 1.5rem; font-weight: 850; letter-spacing: -.06em; }
+    header span:last-child { font-size: .875rem; color: #d1e0cc; }
+    main { flex: 1; display: grid; grid-template-columns: 1fr 1fr; align-items: center;
+      gap: clamp(26px, 7vw, 100px); padding-block: clamp(32px, 7vw, 88px); }
+    h1 { font-size: clamp(3.1rem, 8vw, 7rem); line-height: .91; letter-spacing: -.085em; margin: 0; }
+    h1 span { display: block; color: #d4fa75; }
+    p { color: #d1e0cc; max-width: 33ch; line-height: 1.6; margin: 24px 0; font-size: 1.0625rem; }
+    a.art:hover::before { background: #e7ffa8; }
+    .art:focus-visible { outline: 3px solid white; outline-offset: 5px; }
+    .art { position: relative; display: grid; place-items: center; isolation: isolate; overflow: hidden;
+      min-height: 280px; aspect-ratio: 1; border-radius: 32px; color: #162c1e; text-decoration: none;
+      background: repeating-radial-gradient(circle at center, #c6ed79 0 24px, #618547 25px 26px, #c6ed79 27px 35px); }
+    .art::before { content: ""; position: absolute; inset: 15%; border-radius: 50%; z-index: -1;
+      background: #d4fa75; border: 1px solid #47713b; box-shadow: 0 0 0 14px #c6ed79ab; }
+    .art span { font-size: clamp(2rem, 6vw, 5rem); line-height: 1; letter-spacing: -.07em;
+      font-weight: 900; text-align: center; }
+    @media (max-width: 700px) {
+      .layout { width: calc(100% - 36px); }
+      header { padding-block: 16px; }
+      main { grid-template-columns: 1fr; align-content: start; }
+      .art { min-height: 160px; aspect-ratio: 2.1; }
+      .art::before { inset: auto; width: min(42%, 180px); aspect-ratio: 1; }
+    }
+  </style>
+</head>
+<body>
+  <noscript><img alt="" height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=4249936865304289&amp;ev=PageView&amp;noscript=1"
+    /></noscript>
+  <div class="layout">
+    <header><span class="brand">Chotu</span><span>Telegram channel</span></header>
+    <main>
+      <section aria-labelledby="headline">
+        <h1 id="headline">Follow Chotu <span>on Telegram.</span></h1>
+        <p>Join the channel to see the latest Chotu posts and updates in one place.</p>
+      </section>
+      <div class="art"><span>Invite pending</span></div>
+    </main>
+  </div>
+</body>
+</html>
